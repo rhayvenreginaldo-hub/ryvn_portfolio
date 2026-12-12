@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RYVN. | Rhayven John A. Reginaldo – Graphic Designer Portfolio</title>
+<meta name="description" content="Portfolio of Rhayven John A. Reginaldo: graphic designer, layout artist and creative visual designer. RYVN. — Creativity Meets Purpose.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Pixelify+Sans:wght@500;700&family=Playfair+Display:wght@700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--olive:#4a4a30;--olive2:#2e2f1c;--mus:#e3a128;--mus2:#c48a14;--brown:#8b6316;--cream:#efe4d4;--ink:#23240f;--mx:50vw;--my:50vh}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 10% 20%,#6b6a45,transparent 50%),var(--olive);color:var(--cream);font:400 1rem/1.7 'Montserrat',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(circle 420px at var(--mx) var(--my),rgba(227,161,40,.25),transparent 70%)}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+main,header,footer{position:relative;z-index:2}
+.px{font-family:'Silkscreen',monospace;text-transform:uppercase}
+.wrap{max-width:1040px;margin:auto;padding:0 5vw;position:relative}
+section{padding:90px 0;position:relative}
+.band{position:absolute;left:0;right:0;background:var(--mus);z-index:0}
+.panel{position:relative;z-index:1;border-radius:64px;padding:clamp(28px,5vw,60px);background:linear-gradient(180deg,#a67a19,#8b6316);box-shadow:inset 0 2px 0 rgba(255,255,255,.2),0 24px 50px rgba(0,0,0,.35)}
+.panel.l{background:linear-gradient(180deg,#eaaa33,#d99a1f);color:var(--ink)}
+.panel.d{background:linear-gradient(180deg,#34351f,#262713)}
+.pill{display:inline-block;position:relative;z-index:2;padding:.5em 1.8em;border-radius:99px;background:linear-gradient(180deg,#f3ebdd,#cfc3b0);color:var(--ink);box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.pill.m{background:linear-gradient(180deg,#d29a1c,#b27c0d);color:var(--cream)}
+.head{text-align:center;margin-bottom:-26px;position:relative;z-index:3}
+.head small{display:block;font-size:.85rem;opacity:.85}.head .pill{padding:.6em 2.4em}.head b{display:block;font:700 clamp(1.5rem,4vw,2.4rem) 'Silkscreen';letter-spacing:.04em;line-height:1.1}
+.panel.hd{padding-top:60px}
+.btn{display:inline-block;padding:.9em 2.2em;border-radius:99px;font:700 .85rem 'Montserrat';letter-spacing:.06em;border:2px solid var(--cream);color:var(--cream);background:transparent;cursor:pointer;transition:.3s}
+.btn.f{background:var(--cream);color:var(--ink)}
+.btn:hover{box-shadow:0 0 28px rgba(227,161,40,.8);background:var(--mus);color:var(--ink);border-color:var(--mus)}
+.cd,.cr{position:fixed;top:0;left:0;z-index:999;pointer-events:none;transform:translate(-50%,-50%)}
+.cd{width:10px;height:10px;background:var(--mus);box-shadow:0 0 0 2px var(--ink)}
+.cr{width:36px;height:36px;border:2px solid var(--mus);border-radius:8px;transition:width .2s,height .2s,background .2s}
+.cr.big{width:64px;height:64px;background:rgba(227,161,40,.2)}
+@media(hover:none){.cd,.cr{display:none}}
+#pre{position:fixed;inset:0;z-index:2000;background:var(--olive2);display:grid;place-items:center;text-align:center}
+.bar{width:min(300px,70vw);height:30px;border:3px solid var(--cream);padding:3px;margin:0 auto 12px}
+.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,var(--cream) 0 14px,transparent 14px 18px)}
+header{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:center;padding:0 4vw}
+.nb{width:100%;max-width:1000px;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:12px 28px;background:var(--mus);color:var(--ink);border-radius:0 0 44px 44px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.logo{padding:.4em 1.6em;border-radius:20px;background:var(--olive2);color:var(--cream);font-size:1.1rem}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{font-weight:500;font-size:.9rem;padding:4px 2px;border-bottom:2px solid transparent;transition:.25s}
+nav a:hover,nav a.on{border-color:var(--ink)}
+.burger{display:none;width:42px;height:42px;border-radius:14px;border:2px solid var(--ink);background:none;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+#home{padding-top:110px}
+#home:before{content:"";position:absolute;left:0;right:0;top:32%;height:34%;background:var(--mus2);opacity:.9}
+.hero{text-align:center}
+.frame{position:relative;width:clamp(200px,32vw,300px);aspect-ratio:1;margin:0 auto -90px;z-index:4}
+.circ{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:var(--mus);border:8px solid var(--mus2);box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.circ img,.circ canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.arc{position:absolute;inset:-22px;border-radius:50%;border:12px solid var(--mus2);border-left-color:transparent;border-bottom-color:transparent;transform:rotate(25deg);z-index:-1}
+.say{position:absolute;right:-32%;top:26%;text-align:right;font-size:.85rem;line-height:1.35}
+.ringlogo{position:absolute;left:3%;top:-10px;width:120px;height:150px;z-index:4}
+.ringlogo .rg{position:absolute;inset:0 18px 24px 0;border:9px solid #d9ccb8;border-radius:50% 50% 46% 46%;transform:rotate(-8deg)}
+.ringlogo .bd{position:absolute;left:20px;bottom:0;width:70px;height:70px;border-radius:50%;background:var(--olive2);display:grid;place-items:center;font-size:.8rem;color:var(--mus);box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.loader{position:absolute;left:3%;top:190px;width:min(200px,28vw);text-align:left;z-index:4}
+.loader .bar{width:100%;height:24px;border-width:2px;margin:0 0 4px;padding:2px;background:rgba(0,0,0,.15)}
+.loader .bar i{animation:ld 4s steps(9) infinite}.loader span{font-size:.85rem}
+@keyframes ld{0%{width:0}85%,100%{width:100%}}
+.hp{padding-top:110px;text-align:center}
+.pt{font-size:clamp(3.6rem,12.5vw,9.5rem);line-height:1;font-weight:400;position:relative;display:inline-block;margin-top:10px}
+.pa{font-family:'Playfair Display',serif;font-weight:700;background:linear-gradient(180deg,#f7efe2,#c9bca7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pb{font-family:'Silkscreen',monospace;color:#e9ddcb;text-transform:lowercase}
+.ghost{position:absolute;right:-1%;top:-14%;width:clamp(50px,8vw,92px);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.sub{font:500 clamp(1rem,2.4vw,1.5rem) 'Pixelify Sans';margin:4px 0 16px}
+.hp p{max-width:60ch;margin:0 auto;opacity:.92;font-size:.95rem}
+.name{margin:-26px auto 0;font:500 clamp(.85rem,2.2vw,1.3rem) 'Pixelify Sans';letter-spacing:.04em;padding:.7em 2.4em}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px;position:relative;z-index:2}
+.conn{display:flex;justify-content:space-between;align-items:center;margin:50px 0 0;position:relative;z-index:2}
+.conn:before{content:"";position:absolute;left:10%;right:10%;top:50%;border-top:2px dotted rgba(239,228,212,.5)}
+.sq{width:64px;height:64px;border-radius:20px;background:var(--cream);color:var(--brown);border:0;font-size:1.7rem;cursor:pointer;position:relative;box-shadow:0 8px 20px rgba(0,0,0,.35);transition:.25s}
+.sq:hover{transform:translateY(-4px) rotate(-5deg)}.sq.on{color:#d43b2f}
+.coin{width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,#fff,#a79c8b);color:var(--olive2);display:grid;place-items:center;font:700 1.6rem 'Silkscreen';position:relative;box-shadow:0 8px 20px rgba(0,0,0,.4);animation:spin 8s linear infinite}
+@keyframes spin{50%{transform:rotateY(180deg)}}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:start}
+.about p{margin-bottom:14px;font-size:.95rem}
+.edu{display:grid;gap:14px}
+.card{padding:16px 22px;border-radius:26px;background:rgba(239,228,212,.1);border:1.5px solid rgba(227,161,40,.6)}
+.card small{color:var(--mus);font-weight:700;letter-spacing:.08em}.card b{display:block;font:500 1.1rem 'Pixelify Sans'}
+.exp{text-align:center;color:var(--ink)}
+.exp div{padding:6px 0;font-size:.98rem}.exp b{font-weight:700}
+.sticker{position:absolute;left:-20px;top:30px;width:110px;transform:rotate(-14deg);animation:bob 4s ease-in-out infinite}
+.tag{position:absolute;right:-24px;top:40%;padding:1em 1.4em;border-radius:14px;background:#d8cdbb;color:#4a4a30;font:500 1rem 'Pixelify Sans';box-shadow:0 8px 20px rgba(0,0,0,.35);transform:rotate(3deg);z-index:5}
+.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:46px 0 10px}
+.filters button{padding:.45em 1.1em;border-radius:99px;border:1.5px solid var(--mus);background:none;color:var(--cream);font:500 .78rem 'Montserrat';cursor:pointer;transition:.25s}
+.filters button.on,.filters button:hover{background:var(--mus);color:var(--ink)}
+.stage{position:relative;height:clamp(360px,56vw,500px);margin-top:10px;touch-action:pan-y}
+.ph{position:absolute;left:50%;top:10px;width:clamp(150px,23vw,230px);aspect-ratio:9/16;border-radius:26px;border:4px solid var(--mus);overflow:hidden;cursor:pointer;background:linear-gradient(160deg,var(--brown),var(--olive2));transition:transform .6s cubic-bezier(.2,.8,.2,1),filter .4s,opacity .4s;box-shadow:0 18px 36px rgba(0,0,0,.45);display:grid;place-items:center;font:700 2.4rem 'Silkscreen';color:rgba(239,228,212,.4)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.ph:hover img{transform:scale(1.1)}
+.ar{position:absolute;top:42%;z-index:20;width:48px;height:48px;border-radius:14px;border:0;background:var(--mus);color:var(--ink);font-size:1.3rem;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.ar.p{left:max(2%,calc(50% - 160px))}.ar.n{right:max(2%,calc(50% - 160px))}
+.cap{text-align:center;margin-top:-30px;position:relative;z-index:21}
+.cap .pill{font-size:clamp(1rem,3vw,1.7rem);padding:.5em 1.6em}
+.modal{position:fixed;inset:0;z-index:500;background:rgba(20,20,8,.92);display:none;place-items:center;padding:4vw;overflow:auto}
+.modal.open{display:grid}
+.mbox{max-width:980px;width:100%;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;padding:28px;border-radius:36px;background:var(--olive2);border:3px solid var(--mus);position:relative}
+.mi{position:relative;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,var(--brown),var(--olive2))}
+.mbox h3{font:700 1.9rem 'Silkscreen';text-transform:uppercase;color:var(--mus);line-height:1.1}
+.mbox dt{color:var(--mus);font-weight:700;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;margin-top:14px}
+.x{position:absolute;top:12px;right:14px;width:42px;height:42px;border-radius:14px;border:0;background:var(--mus);color:var(--ink);cursor:pointer;font-size:1.1rem;z-index:3}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.chips span{padding:.5em 1.3em;border-radius:99px;border:1.5px solid var(--mus);font-weight:500;font-size:.9rem;transition:.25s}
+.chips span:hover{background:var(--mus);color:var(--ink)}
+.apps{display:flex;gap:clamp(12px,3vw,28px);justify-content:center;flex-wrap:wrap}
+.app{text-align:center;font-size:.75rem}
+.app i{display:grid;place-items:center;width:clamp(60px,10vw,84px);aspect-ratio:1;border-radius:22px;margin:0 auto 8px;font:700 1.2rem 'Silkscreen';font-style:normal;box-shadow:0 10px 22px rgba(0,0,0,.45);transition:.3s}
+.app:hover i{transform:translateY(-10px) rotate(-6deg)}
+.cta{font:700 clamp(1.4rem,4.4vw,2.8rem)/1.2 'Silkscreen';text-transform:uppercase;text-align:center;margin-bottom:30px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+form{display:grid;gap:12px}
+input,textarea{width:100%;padding:15px 20px;border-radius:22px;border:2px solid var(--brown);background:rgba(255,255,255,.4);color:var(--ink);font:inherit}
+input::placeholder,textarea::placeholder{color:#5a4a1c}
+input:focus,textarea:focus{outline:none;border-color:var(--ink);background:rgba(255,255,255,.65)}
+textarea{min-height:130px;resize:vertical}
+.links{display:grid;gap:12px;align-content:start}
+.links a{display:flex;justify-content:space-between;gap:10px;padding:15px 24px;border-radius:99px;background:var(--olive2);color:var(--cream);font-weight:500;font-size:.9rem;transition:.3s}
+.links a:hover{transform:translateX(8px);background:var(--ink)}
+.panel.l .btn{border-color:var(--ink);color:var(--ink)}.panel.l .btn.f{background:var(--ink);color:var(--cream)}
+footer{text-align:center;padding:30px 5vw 60px;font-size:.85rem}footer b{display:block;font:700 1.4rem 'Silkscreen';color:var(--mus)}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+.burger{display:block}
+nav{position:fixed;left:4vw;right:4vw;top:70px;background:var(--mus);border-radius:30px;padding:22px;transform:translateY(-130%);transition:transform .5s;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+nav.open{transform:none}nav ul{flex-direction:column;gap:14px;text-align:center}
+.about,.contact,.mbox{grid-template-columns:1fr}
+.say,.ringlogo,.tag,.sticker,.loader{display:none}
+.panel{border-radius:44px}.hp{padding-top:100px}
+.ghost{top:-20%}
+.stage{height:380px}.ph{width:42vw}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="pre" aria-hidden="true"><div><div class="bar"><i></i></div><div class="px" style="font-size:1.2rem">Loading</div></div></div>
+<div class="cd"></div><div class="cr"></div>
+
+<header><div class="nb">
+  <a href="#home" class="logo px">RYVN.</a>
+  <button class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="nav"><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#works">Works</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+
+<main>
+<section id="home"><div class="wrap hero">
+  <div class="ringlogo"><div class="rg"></div><div class="bd px">RYVN.</div></div>
+  <div class="loader px"><div class="bar"><i></i></div><span>Loading</span></div>
+  <div class="frame" id="portrait"><div class="arc"></div><div class="circ"><img src="assets/profile.jpg" alt="Portrait of Rhayven John A. Reginaldo"><canvas id="gold" aria-hidden="true"></canvas></div><div class="say">That's me!<br>Nice to meet you</div></div>
+  <div class="panel hp">
+    <h1 class="pt"><span class="pa">Port</span><span class="pb">folio</span><span class="ghost" data-g="1"></span></h1>
+    <div class="sub">Graphic Design 2026 ←</div>
+    <p>Hi, I'm Rhayven Reginaldo, a Graphic Designer passionate about creating meaningful visuals, engaging layouts, and creative designs that communicate ideas. Turning ideas into visual stories.</p>
+  </div>
+  <div class="pill m name">Rhayven John A. Reginaldo | Graphic Designer</div>
+  <div class="btns"><a href="#works" class="btn f mag">View My Works</a><a href="assets/Reginaldo_Rhayven_Resume.pdf" download class="btn mag">Download Resume</a></div>
+  <div class="conn"><button class="sq" id="like" aria-label="Like">♥</button><div class="coin">R</div><button class="sq" id="share" aria-label="Share">➦</button></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="head rv"><div class="pill"><small>Get to know me</small><b>About me</b></div></div>
+  <div class="panel d hd rv"><div class="about">
+    <div>
+      <p>I'm a BSIT student at the University of Eastern Pangasinan who found a passion for graphic design. I enjoy turning ideas into posters, pubmats and layouts that are clear, bold and memorable.</p>
+      <p>As Layout and Graphic Designer of The Eastern Rays, I design publication pages and graphics for university news and activities. My approach: start with the message, build a strong hierarchy, then polish with typography and color.</p>
+      <p>My goal is to grow into a professional designer and work with agencies and clients on projects that matter.</p>
+    </div>
+    <div class="edu">
+      <div class="card"><small>2024 – PRESENT</small><b>BS Information Technology</b>University of Eastern Pangasinan</div>
+      <div class="card"><small>SENIOR HIGH</small><b>STEM Strand</b>Graduated with academic honors</div>
+      <div class="card"><small>ACHIEVEMENTS</small><b>IT Week Champion</b>1st Place Poster Contest 2025 · Pixel Forge 2026</div>
+    </div>
+  </div></div>
+</div></section>
+
+<section id="experience"><div class="band" style="top:30%;height:48%"></div><div class="wrap">
+  <div class="head rv"><div class="pill"><small>My journey</small><b>Experience</b></div></div>
+  <div class="panel l hd exp rv">
+    <span class="sticker" data-g="1"></span><span class="tag">Open to work</span>
+    <div><b>Layout and Graphic Designer</b> — The Eastern Rays (2026 – Present)</div>
+    <div><b>Treasurer</b> — Pag-asa Youth Association of the Philippines (2025 – Present)</div>
+    <div><b>Poster Design Champion</b> — IT Week 2025</div>
+    <div><b>Champion</b> — Pixel Forge, IT Week 2026</div>
+    <div><b>Work Immersion</b> — School Nurse Office (Senior High)</div>
+  </div>
+</div></section>
+
+<section id="works"><div class="wrap">
+  <div class="head rv"><div class="pill"><small>My designs</small><b>Selected works</b></div></div>
+  <div class="filters" id="filters"></div>
+  <div class="stage" id="stage"><button class="ar p" id="pv" aria-label="Previous">‹</button><button class="ar n" id="nx" aria-label="Next">›</button></div>
+  <div class="cap"><div class="pill m px" id="ct">Project</div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="head rv"><div class="pill"><small>What I use</small><b>Skills &amp; tools</b></div></div>
+  <div class="panel d hd rv">
+    <div class="chips"><span>Graphic Design</span><span>Poster Design</span><span>Layout Design</span><span>Typography</span><span>Visual Composition</span><span>Branding</span><span>Social Media Design</span><span>Photo Editing</span></div>
+    <div class="apps">
+      <div class="app"><i style="background:linear-gradient(135deg,#00c4cc,#7d2ae8);color:#fff;font-size:.8rem">Canva</i>Canva</div>
+      <div class="app"><i style="background:#1e1e1e"><svg viewBox="0 0 38 57" width="26" height="39"><path fill="#1abcfe" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0acf83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#ff7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#f24e1e" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#a259ff" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg></i>Figma</div>
+      <div class="app"><i style="background:#001e36;color:#31a8ff;border:2px solid #31a8ff">Ps</i>Photoshop</div>
+      <div class="app"><i style="background:#e44d26;color:#fff;font-size:.8rem">HTML</i>HTML</div>
+      <div class="app"><i style="background:#264de4;color:#fff;font-size:.9rem">CSS</i>CSS</div>
+      <div class="app"><i style="background:#f7df1e;color:#222">JS</i>JavaScript</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="head rv"><div class="pill"><small>Say hi</small><b>Contact me</b></div></div>
+  <div class="panel l hd rv">
+    <div class="cta">Have a project in mind? Let's create something meaningful.</div>
+    <div class="contact">
+      <form id="form">
+        <input name="n" placeholder="Your name" required aria-label="Your name">
+        <input name="e" type="email" placeholder="Your email" required aria-label="Your email">
+        <textarea name="m" placeholder="Tell me about your project" required aria-label="Message"></textarea>
+        <button class="btn f mag" type="submit">Send Message</button>
+      </form>
+      <div class="links">
+        <a href="mailto:rhayvenreginaldo@gmail.com">Email <span>rhayvenreginaldo@gmail.com</span></a>
+        <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+        <a href="https://www.behance.net/your-profile" target="_blank" rel="noopener">Behance <span>↗</span></a>
+        <a href="https://facebook.com/your.page" target="_blank" rel="noopener">Facebook <span>↗</span></a>
+        <a href="assets/Reginaldo_Rhayven_Resume.pdf" download>Download Resume <span>↓</span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><b>RYVN.</b>Creativity Meets Purpose.<br>© 2026 Rhayven John A. Reginaldo</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Project details"><div class="mbox"><button class="x" id="mx" aria-label="Close">✕</button><div class="mi" id="mi"></div><div id="mt"></div></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,touch=matchMedia('(hover:none)').matches;
+
+/* pixel ghost */
+const R=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`,D='#1d1d10',W='#f3eadb';
+const ghost=`<svg viewBox="0 0 12 11" shape-rendering="crispEdges" aria-hidden="true">${R(5,0,2,1,D)+R(4,1,4,1,D)+R(3,2,6,1,D)+R(1,3,10,1,D)+R(3,4,6,1,W)+R(2,5,8,5,W)+R(4,6,1,1,D)+R(7,6,1,1,D)+R(5,8,2,1,'#c9bca7')+R(2,10,2,1,W)+R(5,10,2,1,W)+R(8,10,2,1,W)}</svg>`;
+$$('[data-g]').forEach(e=>e.innerHTML=ghost);
+
+/* ===== EDIT YOUR PROJECTS HERE =====
+   Put images in assets/works/ and set img to the file name. */
+const cats={poster:'Poster Design',social:'Social Media & Pubmats',editorial:'Publication & Editorial',branding:'Branding & Logo',layout:'Layout Design',creative:'Creative & Personal'};
+const works=[
+{cat:'poster',title:'IT Week 2025 Poster',img:'work-1.jpg',desc:'Championship poster for the IT Week 2025 poster contest.',concept:'Bold typography with a futuristic tech mood.',tools:'Photoshop, Canva',role:'Concept, layout and full design'},
+{cat:'social',title:'Event Pubmat',img:'work-2.jpg',desc:'Social media graphic announcing a school event.',concept:'High contrast color blocks for fast readability on feeds.',tools:'Canva, Photoshop',role:'Design and copy layout'},
+{cat:'editorial',title:'The Eastern Rays Layout',img:'work-3.jpg',desc:'Publication page layout for the university newspaper.',concept:'Clean grid with strong headline hierarchy.',tools:'Canva, Photoshop',role:'Layout and graphics'},
+{cat:'branding',title:'Brand Identity Concept',img:'work-4.jpg',desc:'Logo and brand sheet concept.',concept:'Simple mark that scales from avatar to banner.',tools:'Figma, Photoshop',role:'Logo and brand guide'},
+{cat:'layout',title:'Magazine Spread',img:'work-5.jpg',desc:'Two-page editorial spread.',concept:'Large imagery balanced with generous whitespace.',tools:'Canva',role:'Layout design'},
+{cat:'poster',title:'Pixel Forge Poster',img:'work-6.jpg',desc:'Poster for the Pixel Forge competition, IT Week 2026.',concept:'Pixel motifs mixed with a warm palette.',tools:'Photoshop',role:'Concept and design'},
+{cat:'social',title:'Organization Announcement',img:'work-7.jpg',desc:'Announcement graphic for PYAP activities.',concept:'Friendly, youthful and easy to read.',tools:'Canva',role:'Design'},
+{cat:'creative',title:'Personal Poster Series',img:'work-8.jpg',desc:'Self-initiated poster experiments.',concept:'Exploring type, texture and color.',tools:'Photoshop, Figma',role:'Everything'},
+{cat:'editorial',title:'Feature Page',img:'work-9.jpg',desc:'Feature article page for the school publication.',concept:'Magazine-style opener with pull quote.',tools:'Canva, Photoshop',role:'Layout and photo editing'}];
+
+const stage=$('#stage');let list=works,idx=0;
+const wimg=w=>`<img src="assets/works/${w.img}" alt="${w.title}" loading="lazy" onerror="this.remove()">`;
+function render(f='all'){
+  list=works.filter(w=>f==='all'||w.cat===f);idx=Math.floor(list.length/2);
+  $$('.ph').forEach(e=>e.remove());
+  list.forEach((w,i)=>{const c=document.createElement('div');c.className='ph';c.tabIndex=0;c.innerHTML=w.title.split(' ').map(x=>x[0]).slice(0,2).join('')+wimg(w);
+    const act=()=>i===idx?open(w):go(i);c.onclick=act;c.onkeydown=e=>{if(e.key==='Enter')act()};stage.appendChild(c)});
+  fan();hov();
+}
+function fan(){const cs=$$('.ph'),w=stage.clientWidth,step=w<700?w*.2:Math.min(w*.19,190),lim=w<700?1:2;
+  cs.forEach((c,i)=>{const d=i-idx,a=Math.abs(d);c.style.transform=`translateX(calc(-50% + ${d*step}px)) translateY(${a*a*10}px) rotate(${d*7}deg) scale(${1-a*.07})`;c.style.zIndex=10-a;c.style.opacity=a>lim?0:1;c.style.pointerEvents=a>lim?'none':'auto';c.style.filter=a?'brightness(.75)':'none'});
+  $('#ct').textContent=list[idx]?list[idx].title:''}
+const go=n=>{if(!list.length)return;idx=(n+list.length)%list.length;fan()};
+$('#pv').onclick=()=>go(idx-1);$('#nx').onclick=()=>go(idx+1);addEventListener('resize',fan);
+let sx=null;stage.addEventListener('pointerdown',e=>sx=e.clientX);stage.addEventListener('pointerup',e=>{if(sx!==null&&Math.abs(e.clientX-sx)>50)go(idx+(e.clientX<sx?1:-1));sx=null});
+$('#filters').innerHTML=['all',...Object.keys(cats)].map((k,i)=>`<button class="${i?'':'on'}" data-k="${k}">${k==='all'?'All':cats[k]}</button>`).join('');
+$$('#filters button').forEach(b=>b.onclick=()=>{$$('#filters button').forEach(x=>x.classList.toggle('on',x===b));render(b.dataset.k)});
+function open(w){$('#mi').innerHTML=`<div style="aspect-ratio:9/16"></div>`+wimg(w).replace('<img','<img style="position:absolute;inset:0;height:100%;object-fit:cover"');$('#mt').innerHTML=`<span class="px" style="color:var(--mus);font-size:.75rem">${cats[w.cat]}</span><h3>${w.title}</h3><p style="margin-top:12px">${w.desc}</p><dl><dt>Design concept &amp; inspiration</dt><dd>${w.concept}</dd><dt>Software used</dt><dd>${w.tools}</dd><dt>My contribution</dt><dd>${w.role}</dd></dl>`;$('#modal').classList.add('open');$('#mx').focus()}
+const close=()=>$('#modal').classList.remove('open');$('#mx').onclick=close;$('#modal').onclick=e=>{if(e.target.id==='modal')close()};addEventListener('keydown',e=>{if(e.key==='Escape')close();if(!$('#modal').classList.contains('open')){if(e.key==='ArrowLeft')go(idx-1);if(e.key==='ArrowRight')go(idx+1)}});
+
+/* cursor / spotlight / magnetic */
+let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;const cd=$('.cd'),cr=$('.cr'),rt=document.documentElement;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;rt.style.setProperty('--mx',mx+'px');rt.style.setProperty('--my',my+'px');cd.style.left=mx+'px';cd.style.top=my+'px'});
+if(!touch&&!reduce)(function l(){rx+=(mx-rx)*.18;ry+=(my-ry)*.18;cr.style.left=rx+'px';cr.style.top=ry+'px';requestAnimationFrame(l)})();
+function hov(){$$('a,button,.ph,input,textarea').forEach(el=>{el.onmouseenter=()=>cr.classList.add('big');el.onmouseleave=()=>cr.classList.remove('big')})}
+if(!touch&&!reduce)$$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.3}px,${(e.clientY-r.top-r.height/2)*.4}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+
+/* gold portrait reveal */
+(function(){
+  const f=$('#portrait'),cv=$('#gold'),ctx=cv.getContext('2d'),mk=document.createElement('canvas'),mc=mk.getContext('2d'),gi=new Image();gi.src='assets/profile-gold.jpg';
+  const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);cv.width=mk.width=r.width*d;cv.height=mk.height=r.height*d};size();addEventListener('resize',size);
+  let inside=false,last=0,a=0;
+  function paint(x,y){const Rr=cv.width*.16,g=mc.createRadialGradient(x,y,0,x,y,Rr);g.addColorStop(0,'rgba(0,0,0,.55)');g.addColorStop(.55,'rgba(0,0,0,.3)');g.addColorStop(1,'rgba(0,0,0,0)');mc.fillStyle=g;mc.beginPath();mc.arc(x,y,Rr,0,7);mc.fill()}
+  function mv(cx,cy){const r=cv.getBoundingClientRect(),k=cv.width/r.width;paint((cx-r.left)*k,(cy-r.top)*k);last=performance.now()}
+  f.addEventListener('pointermove',e=>{inside=true;mv(e.clientX,e.clientY)});f.addEventListener('pointerleave',()=>inside=false);
+  f.addEventListener('touchmove',e=>{inside=true;mv(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});f.addEventListener('touchend',()=>inside=false);
+  (function loop(t){
+    mc.globalCompositeOperation='destination-out';mc.fillStyle='rgba(0,0,0,.018)';mc.fillRect(0,0,mk.width,mk.height);mc.globalCompositeOperation='source-over';
+    if(!reduce&&!inside&&t-last>3000){a+=.025;paint(cv.width*(.5+.3*Math.sin(a)),cv.height*(.5+.28*Math.sin(a*1.6)))}
+    ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,cv.width,cv.height);
+    if(gi.complete&&gi.naturalWidth){ctx.drawImage(gi,0,0,cv.width,cv.height);ctx.globalCompositeOperation='destination-in';ctx.drawImage(mk,0,0)}
+    requestAnimationFrame(loop)})(0);
+})();
+
+/* nav, reveals, buttons, form */
+const nav=$('#nav'),bg=$('#bg');
+bg.onclick=()=>{const o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰'};
+$$('nav a').forEach(a=>a.onclick=()=>{nav.classList.remove('open');bg.textContent='☰'});
+const secs=$$('main section');
+addEventListener('scroll',()=>{const y=scrollY+innerHeight*.4;secs.forEach(s=>{if(y>=s.offsetTop&&y<s.offsetTop+s.offsetHeight)$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+s.id))})},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rv').forEach(el=>io.observe(el));
+$('#like').onclick=e=>e.currentTarget.classList.toggle('on');
+$('#share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else{await navigator.clipboard.writeText(location.href);$('#share').textContent='✓'}}catch(e){}};
+$('#form').onsubmit=e=>{e.preventDefault();const f=e.target;location.href=`mailto:rhayvenreginaldo@gmail.com?subject=${encodeURIComponent('Portfolio inquiry from '+f.n.value)}&body=${encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')')}`};
+render();
+
+/* preloader + intro */
+const intro=()=>{$('#pre').remove();document.body.style.overflow=''};
+document.body.style.overflow='hidden';
+if(window.gsap&&!reduce){
+  gsap.timeline({onComplete:intro}).to('#pre .bar i',{width:'100%',duration:1.4,ease:'steps(9)'}).to('#pre',{yPercent:-100,duration:.9,ease:'power4.inOut',delay:.2})
+    .from('.pa,.pb',{y:70,opacity:0,stagger:.15,duration:.9,ease:'power4.out'},'-=.4').from('.frame',{scale:.7,opacity:0,duration:.9,ease:'back.out(1.6)'},'<');
+}else setTimeout(intro,300);
+</script>
+</body>
+</html>
